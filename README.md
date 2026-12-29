@@ -78,9 +78,4 @@ To remove the workarounds after a future update, take a snapshot first, then run
 
 **Figure 1.** Check the PDF file.
 
-
-**Figure 16.** System fully up to date, with 0 upgrading and 0 not upgrading.
-
-![Final full-upgrade](images/image-775452776c2f658e.png)
-
 ## That’s all for today’s fixes, I hope you guys managed to overcome your problems too.
