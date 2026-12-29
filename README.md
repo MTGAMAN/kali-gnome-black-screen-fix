@@ -76,65 +76,8 @@ To remove the workarounds after a future update, take a snapshot first, then run
 
 ## Screenshots
 
-**Figure 1.** Black screen after the upgrade.
+**Figure 1.** Check the PDF file.
 
-![Black screen after upgrade](images/image-6cc78de14721c4ed.png)
-
-**Figure 2.** Reinstalling the kernel headers.
-
-![Kernel headers reinstall](images/image-f0f3aeb9b964bc36.png)
-
-**Figure 3.** The screen is still black after the reinstall.
-
-![Screen still black](images/image-f1e3cce8382460cd.png)
-
-**Figure 4.** Video memory raised to 128 MB.
-
-![Video memory setting](images/image-1d629c069c8c3d78.png)
-
-**Figure 5.** TTY diagnostics showing disk space and the disabled lightdm service.
-
-![TTY diagnostics](images/image-a50e51fafb3762f0.png)
-
-**Figure 6.** gdm journal with repeated session failures.
-
-![gdm journal](images/image-1106ee65a0c4fb7b.png)
-
-**Figure 7.** gdm service status.
-
-![gdm service status](images/image-340716c9e9791851.png)
-
-**Figure 8.** GNOME Shell packages not upgrading.
-
-![Packages not upgrading](images/image-d253905839775e02.png)
-
-**Figure 9.** Simulated GNOME Shell upgrade with no removals.
-
-![Simulated upgrade](images/image-20203787ebc3cad3.png)
-
-**Figure 10.** VM settings before taking the snapshot.
-
-![VM settings](images/image-965c871a5aba6dc2.png)
-
-**Figure 11.** Login screen restored.
-
-![Restored login screen](images/image-17920f5c0dbf12d1.png)
-
-**Figure 12.** GNOME 51 installed, with display commit errors.
-
-![Display commit errors](images/image-2f4ffe835ce216dd.png)
-
-**Figure 13.** Final package upgrade.
-
-![Final package upgrade](images/image-86adbc3b7f69fe14.png)
-
-**Figure 14.** Desktop restored, with the cursor visible.
-
-![Restored desktop](images/image-5ac13caf501563d3.png)
-
-**Figure 15.** Both workaround lines in `/etc/environment`.
-
-![Environment file](images/image-f02f24f888e9de20.png)
 
 **Figure 16.** System fully up to date, with 0 upgrading and 0 not upgrading.
 
